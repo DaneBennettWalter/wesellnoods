@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>We Sell Noods 🍜</title>
+<meta name="description" content="We Sell Noods. Yes, really. The finest noodles and nothing else. Get your mind out of the gutter.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#FFF8E7;color:#2D1B00;font-family:'Segoe UI',system-ui,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.container{text-align:center;padding:2rem;max-width:500px}
+.noodle{font-size:6rem;margin-bottom:1rem;animation:wiggle 2s ease-in-out infinite}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(5deg)}75%{transform:rotate(-5deg)}}
+h1{font-size:3rem;font-weight:800;margin-bottom:.5rem}
+h1 span{color:#FF6B00}
+.wink{font-size:1.2rem;opacity:.7;margin-bottom:2rem}
+.menu{text-align:left;background:#fff;border-radius:12px;padding:1.5rem;margin-bottom:2rem;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.item{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px dashed #EEE}
+.item:last-child{border:none}
+.item .name{font-weight:600}
+.item .price{color:#FF6B00;font-weight:700}
+.cta{display:inline-block;padding:.8rem 2rem;background:#FF6B00;color:white;text-decoration:none;border-radius:8px;font-weight:700;transition:all .3s}
+.cta:hover{background:#E55D00;transform:translateY(-2px)}
+.fine{margin-top:1.5rem;font-size:.7rem;opacity:.3}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="noodle">🍜</div>
+<h1>We Sell <span>Noods</span></h1>
+<p class="wink">Get your mind out of the gutter. 😏</p>
+<div class="menu">
+<div class="item"><span class="name">The Classic Nood</span><span class="price">$8</span></div>
+<div class="item"><span class="name">Spicy Nood</span><span class="price">$9</span></div>
+<div class="item"><span class="name">Noods for Two</span><span class="price">$15</span></div>
+<div class="item"><span class="name">Send Noods (delivery)</span><span class="price">$12</span></div>
+</div>
+<a href="mailto:danebennettwalter@gmail.com?subject=Send Noods" class="cta">Send Noods 📦</a>
+<p class="fine">wesellnoods.com — We're literally just selling noodles.</p>
+</div>
+</body>
+</html>
